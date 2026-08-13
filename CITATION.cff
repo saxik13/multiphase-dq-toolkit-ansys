@@ -21,6 +21,6 @@ keywords:
   - Ansys Electronics Desktop
 
 license: MIT
-repository-code: https://github.com/saxik13/multiphase-dq-transforms-ansys
+repository-code: https://github.com/saxik13/multiphase-dq-toolkit-ansys
 date-released: 2026
 version: 1.0.0
