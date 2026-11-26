@@ -20,8 +20,8 @@ def run(CONFIG):
     builder = SymbolicBuilder(inputs.params)
 
     # 3) Write output file
-    write_aoutvar( builder.variables, inputs.params)
+    filepath = write_aoutvar(builder.variables, inputs.params)
 
-    print("\n[OK] output.aoutvar successfully created.")
+    print(f"\n[OK] .aoutvar file successfully created:\n     {filepath}")
     print("======================================\n")
 

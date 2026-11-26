@@ -7,3 +7,8 @@ _validations/
 *.aedtresults
 *.log
 .vscode/
+
+# generated outputs (examples/ stays tracked)
+/*.aoutvar
+/output_vars.py
+/src/output_vars.py

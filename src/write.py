@@ -1,4 +1,10 @@
-def write_aoutvar(variables, inputs, output_dir="."):
+import os
+
+# project root (parent of src/) - output does not depend on the current working directory
+PROJECT_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+
+
+def write_aoutvar(variables, inputs, output_dir=PROJECT_ROOT):
     """
     Writes variables to an .aoutvar file.
 
@@ -31,10 +37,10 @@ def write_aoutvar(variables, inputs, output_dir="."):
     harmonics_str = "".join(str(h) for h in harmonics)
 
     filename = f"dq_{m}ph_{p}pp_{source}source_h{harmonics_str}_Lmatrix_{IndMatrix}_{rot}.aoutvar"
-    filepath = f"{output_dir}/{filename}"
+    filepath = os.path.join(output_dir, filename)
 
     # exports the dictionary to a Python file
-    filename="output_vars.py"
+    filename = os.path.join(output_dir, "output_vars.py")
     output_vars = {
         name: var["expression"]
         for name, var in variables.items()
